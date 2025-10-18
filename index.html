@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>⏱ Stopwatch</h1>
+
+    <div class="display" id="display">00:00:00.00</div>
+
+    <div class="controls">
+      <button id="startStopBtn" class="btn start">Start</button>
+      <button id="lapBtn" class="btn lap">Lap</button>
+      <button id="resetBtn" class="btn reset">Reset</button>
+      <button id="saveBtn" class="btn save">Save Session</button>
+    </div>
+
+    <div class="laps-container">
+      <h2>Current Laps</h2>
+      <ul id="lapsList"></ul>
+    </div>
+
+    <div class="history-wrapper">
+      <button id="toggleHistoryBtn" class="btn toggle">📜 Show History</button>
+      <div class="history-container" id="historyContainer">
+        <h2>Saved History</h2>
+        <ul id="historyList"></ul>
+        <button id="clearHistoryBtn" class="btn clear">Clear History</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
